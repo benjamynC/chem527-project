@@ -24,8 +24,13 @@ The three tasks shipped with this template say `YYYY-MM-DD` in their headers. Pu
 
 Newest first. Change the link to `archive/NNN-slug.md` when a task moves.
 
-| Number | Task | Status | Due |
-|---|---|---|---|
-| 003 | [Topic declaration](archive/003-topic-declaration.md) | done | 2026-11-08 |
-| 002 | [Copy the course environment](archive/002-environment.md) | done | 2026-11-01 |
-| 001 | [Write `.gitignore`](archive/001-gitignore.md) | done | 2026-11-01 |
+| Number | Task                                                                                 | Status  | Due        |
+| ------ | ------------------------------------------------------------------------------------ | ------- | ---------- |
+| 008    | [Working draft submission](008-working-draft-submission.md)                           | blocked | 2026-11-22 |
+| 007    | [Calculate relative extinction coefficients](007-calculate-extinction-coefficient.md) | blocked | 2026-11-22 |
+| 006    | [PLA2 peak integration](006-pla2-integration.md)                                      | active  | 2026-11-22 |
+| 005    | [Baseline correction and retention-time alignment](archive/005-baseline-alignment.md) | done    | 2026-11-22 |
+| 004    | [Explore the chromatograms](archive/004-explore-chromatograms.md)                     | done    | 2026-11-22 |
+| 003    | [Topic declaration](archive/003-topic-declaration.md)                                 | done    | 2026-11-08 |
+| 002    | [Copy the course environment](archive/002-environment.md)                             | done    | 2026-11-01 |
+| 001    | [Write `.gitignore`](archive/001-gitignore.md)                                      | done    | 2026-11-01 |
