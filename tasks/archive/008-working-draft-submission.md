@@ -1,6 +1,6 @@
 # 008: Working draft submission
 
-- **Status:** active
+- **Status:** done
 - **Created:** 2026-11-21
 - **Updated:** 2026-11-22
 - **Due:** 2026-11-22, 11:59 pm, after task 007
@@ -51,3 +51,5 @@ The Canvas entry is in. Close this task after it is, with the URL you submitted 
 11/22 workbook checked against final-project.md and commited to git
 
 ## Outcome
+
+[github.com/benjamynC/chem527-project/commit/a9acb86a9bc48eac0d9832832a2f813d5d46b2ab](https://github.com/benjamynC/chem527-project/commit/a9acb86a9bc48eac0d9832832a2f813d5d46b2ab)

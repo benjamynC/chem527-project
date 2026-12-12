@@ -24,13 +24,21 @@ The three tasks shipped with this template say `YYYY-MM-DD` in their headers. Pu
 
 Newest first. Change the link to `archive/NNN-slug.md` when a task moves.
 
-| Number | Task                                                                                 | Status  | Due        |
-| ------ | ------------------------------------------------------------------------------------ | ------- | ---------- |
-| 008    | [Working draft submission](008-working-draft-submission.md)                           | blocked | 2026-11-22 |
-| 007    | [Calculate relative extinction coefficients](007-calculate-extinction-coefficient.md) | blocked | 2026-11-22 |
-| 006    | [PLA2 peak integration](006-pla2-integration.md)                                      | active  | 2026-11-22 |
-| 005    | [Baseline correction and retention-time alignment](archive/005-baseline-alignment.md) | done    | 2026-11-22 |
-| 004    | [Explore the chromatograms](archive/004-explore-chromatograms.md)                     | done    | 2026-11-22 |
-| 003    | [Topic declaration](archive/003-topic-declaration.md)                                 | done    | 2026-11-08 |
-| 002    | [Copy the course environment](archive/002-environment.md)                             | done    | 2026-11-01 |
-| 001    | [Write `.gitignore`](archive/001-gitignore.md)                                      | done    | 2026-11-01 |
+| Number | Task                                                                                         | Status  | Due        |
+| ------ | -------------------------------------------------------------------------------------------- | ------- | ---------- |
+| 016    | [Final submission](016-final-submission.md)                                                   | active | 2026-12-09 |
+| 015    | [Summary figures and visual summary](archive/015-summary-figures.md)                                  | done    | 2026-12-09 |
+| 014    | [Cross-species comparison of method accuracy](archive/014-cross-species-comparison.md)                | done    | 2026-12-09 |
+| 013    | [Check the NAJMO file label against the *N. mossambica* proteome](archive/013-mossambica-check.md)  | removed | 2026-12-09 |
+| 012    | [Uncertainty budget and error-source assessment](archive/012-uncertainty-budget.md)                   | done    | 2026-12-09 |
+| 011    | [Apply the workflow to the other four species](archive/011-other-species.md)                          | done    | 2026-12-09 |
+| 010    | [Clean up and refactor into the final notebook](archive/010-clean-up.md)                      | done    | 2026-12-09 |
+| 009    | [Next steps](archive/009-next-steps.md)                                                               | done    | 2026-12-09 |
+| 008    | [Working draft submission](archive/008-working-draft-submission.md)                           | done    | 2026-11-22 |
+| 007    | [Calculate relative extinction coefficients](archive/007-calculate-extinction-coefficient.md) | done    | 2026-11-22 |
+| 006    | [PLA2 peak integration](archive/006-pla2-integration.md)                                      | done    | 2026-11-22 |
+| 005    | [Baseline correction and retention-time alignment](archive/005-baseline-alignment.md)         | done    | 2026-11-22 |
+| 004    | [Explore the chromatograms](archive/004-explore-chromatograms.md)                             | done    | 2026-11-22 |
+| 003    | [Topic declaration](archive/003-topic-declaration.md)                                         | done    | 2026-11-08 |
+| 002    | [Copy the course environment](archive/002-environment.md)                                     | done    | 2026-11-01 |
+| 001    | [Write `.gitignore`](archive/001-gitignore.md)                                              | done    | 2026-11-01 |

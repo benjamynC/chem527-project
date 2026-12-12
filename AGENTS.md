@@ -31,3 +31,18 @@ The student replaces the three lines below and adds a line each time they correc
 - Question: Can the percent of phospholipase A2 in the total protein makeup of cobra venom be estimated from RP-HPLC-UV peak areas?
 - Data: (the files in `data/Arrahman`) one file is one chromatogram, one row is one time measurment. https://figshare.com/articles/dataset/LC-UV_Chromatogram/19447583?file=34549724 accessed 11/07/2026
 - Measured variable: "220 nm": absorbance at 220 nm (unknown units), "254 nm": absorbance at 254 nm (unknown units)
+
+Don't tell me about time constraints or consider duration of time before the deadline in decisions.
+
+do not make any changes to `working-draft.ipynb`
+
+do not make any changes to `final-project.ipynb` or `project.py`. instead, send draft code in chat for me to test. 
+
+do not run the full notebook `final-project.ipynb`
+
+when fullfilling a prompt that effects code in a notebook or .py file, state in the chat clearly when the task has finished and it is safe to touch the files.
+
+notes on the data:
+
+* I will use AR and KA to reference the files in the folder data/Arrahman and data/Kazandjian respectively
+* the retention times for LC-UV peaks comes from the fraction table, Table 1 of Arrahman et al., Toxins 2022, 14, 736, doi:10.3390/toxins14110736, Only toxins in the anticoagulant peaks are listed, identified by MS, so this is not neccessarily every UV peak.
